@@ -12,4 +12,4 @@ edition = "2021"
 license = "MIT"
 
 [workspace.dependencies]
-soroban-sdk = "29.0.0"
+soroban-sdk = "30.0.0"
